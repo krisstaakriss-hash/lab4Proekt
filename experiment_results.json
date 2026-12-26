@@ -1,0 +1,94 @@
+{
+  "split": {
+    "test_size": 0.2,
+    "random_seed": 42,
+    "stratified": true,
+    "train_rows": 800,
+    "test_rows": 200
+  },
+  "selected_model": "Random Forest (400 trees, min_samples_leaf=3, class_weight=balanced)",
+  "selected_metrics": {
+    "roc_auc": 0.8296428571428572,
+    "accuracy": 0.78,
+    "precision": 0.8636363636363636,
+    "recall": 0.8142857142857143,
+    "f1": 0.8382352941176471
+  },
+  "experiments": {
+    "Random Forest (400, sqrt, leaf=3, balanced)": {
+      "roc_auc": 0.8296428571428572,
+      "accuracy": 0.78,
+      "precision": 0.8636363636363636,
+      "recall": 0.8142857142857143,
+      "f1": 0.8382352941176471
+    },
+    "Extra Trees (400, max_features=0.8, leaf=3, balanced)": {
+      "roc_auc": 0.8003571428571429,
+      "accuracy": 0.76,
+      "precision": 0.8333333333333334,
+      "recall": 0.8214285714285714,
+      "f1": 0.8273381294964028
+    },
+    "Gradient Boosting (120, lr=0.04, depth=2)": {
+      "roc_auc": 0.8270238095238095,
+      "accuracy": 0.77,
+      "precision": 0.7901234567901234,
+      "recall": 0.9142857142857143,
+      "f1": 0.847682119205298
+    },
+    "HistGradientBoosting (150, lr=0.06, leaves=7, l2=5)": {
+      "roc_auc": 0.8310714285714287,
+      "accuracy": 0.8,
+      "precision": 0.8289473684210527,
+      "recall": 0.9,
+      "f1": 0.863013698630137
+    },
+    "AdaBoost (100, depth=2, lr=0.05)": {
+      "roc_auc": 0.8016666666666667,
+      "accuracy": 0.775,
+      "precision": 0.7810650887573964,
+      "recall": 0.9428571428571428,
+      "f1": 0.8543689320388349
+    },
+    "Soft Voting (ET + Gradient Boosting + Logistic)": {
+      "roc_auc": 0.8223809523809523,
+      "accuracy": 0.76,
+      "precision": 0.8382352941176471,
+      "recall": 0.8142857142857143,
+      "f1": 0.8260869565217391
+    },
+    "Selected model: Random Forest (400 trees, min_samples_leaf=3, class_weight=balanced)": {
+      "roc_auc": 0.8296428571428572,
+      "accuracy": 0.78,
+      "precision": 0.8636363636363636,
+      "recall": 0.8142857142857143,
+      "f1": 0.8382352941176471
+    }
+  },
+  "cross_validation": {
+    "Random Forest (400, sqrt, leaf=3, balanced)": {
+      "roc_auc_mean": 0.779092261904762,
+      "roc_auc_std": 0.030286394128198044
+    },
+    "Extra Trees (400, max_features=0.8, leaf=3, balanced)": {
+      "roc_auc_mean": 0.7561755952380953,
+      "roc_auc_std": 0.02077359099864597
+    },
+    "Gradient Boosting (120, lr=0.04, depth=2)": {
+      "roc_auc_mean": 0.7641741071428572,
+      "roc_auc_std": 0.04056584875846445
+    },
+    "HistGradientBoosting (150, lr=0.06, leaves=7, l2=5)": {
+      "roc_auc_mean": 0.7649553571428571,
+      "roc_auc_std": 0.029787609807148983
+    },
+    "AdaBoost (100, depth=2, lr=0.05)": {
+      "roc_auc_mean": 0.7500372023809524,
+      "roc_auc_std": 0.03964387202590076
+    },
+    "Soft Voting (ET + Gradient Boosting + Logistic)": {
+      "roc_auc_mean": 0.7720238095238094,
+      "roc_auc_std": 0.032475057679390795
+    }
+  }
+}
